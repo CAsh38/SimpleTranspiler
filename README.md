@@ -63,11 +63,11 @@ The mov instructions is the simplest of all, and as the name says, it moves the 
 
 #### C - ASM translation
 
-| **C Code** 	    | **ASM Code**   	|
-|------------	    |----------------	|
-| `a = a & 0xFF;` | `AND eax, 0xFF` |
-| `b = a | b;`   	| `OR ebx, eax`   |
-| `c = a ^ c;`    | `XOR ecx, eax`  |
+| **C Code** 	    | **ASM Code**    |
+|------------	    |---------------- |
+| `a = a & 0xFF;`   | `AND eax, 0xFF` |
+| `b = a | b;`      | `OR ebx, eax`   |
+| `c = a ^ c;`      | `XOR ecx, eax`  |
 
 ### Arithmetic operations
 
