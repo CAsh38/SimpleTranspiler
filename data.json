@@ -1,0 +1,21 @@
+{
+    "tests": [
+      [
+        {
+          "id": 0,
+          "name": "MOV",
+          "status": "0",
+          "log": "",
+          "time_normal": 0.0,
+          "time_valgrind": 0.0,
+          "timeout": 30000,
+          "test_score": 5
+        }
+      ]
+    ],
+    "test_path": "checker/",
+    "exec_name": [
+      "transpiler"
+    ],
+    "valgrind_enabled": false
+  }

@@ -1,7 +1,16 @@
-build: main.c
-	gcc main.c -o perfect
+CC = gcc
+CFLAGS = -Wall -Wextra -Werror -g -std=c11
+TARGET = transpiler
 
-.PHONY: clean
+.PHONY: all clean
+
+all: $(TARGET)
+
+$(TARGET): main.o parser.o
+	$(CC) $(CFLAGS) -o ../$@ $^
+
+%.o: %.c
+	$(CC) $(CFLAGS) -c -o $@ $^
 
 clean:
-	rm perfect
+	rm -f ../$(TARGET) *.o
