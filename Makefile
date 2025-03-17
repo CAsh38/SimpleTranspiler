@@ -5,4 +5,4 @@ build:
 
 clean:
 	cd src && make clean
-	rm -rf functional
+	rm -rf transpiler
