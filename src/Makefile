@@ -6,7 +6,7 @@ TARGET = transpiler
 
 all: $(TARGET)
 
-$(TARGET): main.o parser.o
+$(TARGET): main.o
 	$(CC) $(CFLAGS) -o ../$@ $^
 
 %.o: %.c
