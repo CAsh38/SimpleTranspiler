@@ -1,0 +1,3 @@
+while (a <= 32)
+while (b < 99)
+while (c > 28)
