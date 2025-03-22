@@ -1,6 +1,20 @@
-# Homework 1 
+# Homework 1
 
 ## Assignment: Simple C-to-Assembly Compiler
+
+**Deadline soft**: 4 aprilie 2025, 11:55PM
+
+**Deadline hard**: 9 aprilie 2025, 11:55PM
+
+**Responsabili**
+
+* Robert Grancsa
+* Adelina Alexe
+
+## Introduction
+![](banner.webp)
+
+In a neon-lit room filled with vintage circuit boards and digital memes, Alex—a modern TikTok brain rot specialist—devised a daring plan to escape Instagram’s endless scroll. Determined to reclaim his mind, he crafted a groundbreaking compiler that transformed addictive algorithms into streams of artful data. With every line of code, toxic noise became immersive stories, intricate music, and thought-provoking visuals, forging a digital sanctuary where creativity reigned. As the algorithmic chains broke, Alex emerged as a quiet revolutionary—a cyber alchemist turning the toxic into transcendent.
 
 ### Objective
 
@@ -20,14 +34,7 @@ Because we want to prevent you from having to juggle with registers and allocate
   - `B` → `ebx`
   - `C` → `ecx`
   - `D` → `edx`
-  - For vector (array) access, use `esi` (or `edi`), e.g., if `v = [1, 2, 3]`, the base address can be represented by a label like `$vec`.
-- **Array Notation:**
-  - Declaring an array: `v = [1, 2, 3]`  
-  - Accessing an element: `c = v[1]` should translate into something like:
-    ```
-    MOV esi, $vec    ; Load the base address of the vector
-    MOV ecx, [esi + 4] ; Load the second element (assuming 4 bytes per element)
-    ```
+ 
   - When 
 - **Data types**
   - We'll assume all of the data types are **4 bytes**
@@ -66,7 +73,7 @@ The mov instructions is the simplest of all, and as the name says, it moves the 
 | **C Code** 	    | **ASM Code**    |
 |------------	    |---------------- |
 | `a = a & 0xFF;`   | `AND eax, 0xFF` |
-| `b = a | b;`      | `OR ebx, eax`   |
+| `b = b \| a`      | `OR ebx, eax`   |
 | `c = a ^ c;`      | `XOR ecx, eax`  |
 
 ### Arithmetic operations
@@ -93,16 +100,26 @@ You might be wondering, why only one operand? Here we have a special rule, and g
 
 When multiplying with MUL, the multiplication will actually take EAX and source2 as the multiplication values, and set them in 2 registers -> EDX and EAX. EDX will store the higher values, and EAX the lower one, acting as a big 8 byte register, because after multiplying two 32 bit number, we might have an overflow. Looking at the table will make it a bit clearer.
 
+Similar to MUL, DIV works with EAX as the primary operand, but it also considers EDX as part of the dividend. This means the division is performed using a 64-bit value (EDX:EAX) divided by the given divisor. The result is stored in EAX, while the remainder is placed in EDX.
+
 | **C Code** 	    | **ASM Code**   	|
 |------------   	|----------------	|
 | `a = a * 3;`   	| `MUL 3`   	    |
 | `b = b * c;`      | `MOV eax, ebx`    |
 |                   | `MUL ecx`         |
 |                   | `MOV ebx, eax`    |
-
-The last 3 rows represent the second operation.
+| `a = a / 3;`    | `MOV eax, a`    |
+|                 | `DIV 3`         |
+|                 | `MOV a, eax`    |
+| `b = b / c;`    | `MOV eax, ebx`  |
+|                 | `DIV ecx`       |
+|                 | `	MOV ebx, eax` |
 
 **Note**: For simplicity, we will never use eax as source2, and we will never never use the value from EDX.
+
+If you use the *DIV* instruction with a **divisor of 0**, the processor will generate a **"Divide Error" exception**, and the program will stop if it is not handled.
+
+Since division requires **EDX** to be set up properly, we should always **zero** it before performing DIV if we are working with unsigned values.
 
 ### Shift operations
 
@@ -187,24 +204,68 @@ Here's a short description of each conditional jump:
 
 #### `for` loop
 
-| **C Code**                               | **ASM Code**          |
-|-------------                             |----------------       |
-| `for (a = 0; a < 10; a++) {`             | `MOV eax, 0`          |
-|                                          | `start_loop:`         |
-|                                          | `CMP eax, 10`         |
-|                                          | `JGE end_loop`        |
-| `// some code here`                      | `; some code here`    |
-|                                          | `ADD eax, 1`          |
-|                                          | `JMP start_loop`      |
-| `}`                                      | `end_loop:`           |
+| **C Code**                    | **ASM Code**          |
+|-------------                  |----------------       |
+| `for (a = 0; a < 10; a++) {`  | `MOV eax, 0`          |
+|                               | `start_loop:`         |
+|                               | `CMP eax, 10`         |
+|                               | `JGE end_loop`        |
+| `// some code here`           | `; some code here`    |
+|                               | `ADD eax, 1`          |
+|                               | `JMP start_loop`      |
+| `}`                           | `end_loop:`           |
 
 #### `while` loop
 
-| **C Code**                  | **ASM Code**                                                  |
-|-------------                |----------------                                               |
-| `while (b < 5) {`           | `start_loop:`                                                 |
-|                             | `CMP ebx, 5`                                                  |
-|                             | `JGE end_loop`                                                |
-| `// some code here`         | `; some code that makes b greater than or equal to 5`            |
-|                             | `JMP start_loop`                                              |
-| `}`                         | `end_loop:`                                                   |        
+| **C Code**          | **ASM Code**                                          |
+|-------------        |----------------                                       |
+| `while (b < 5) {`   | `start_loop:`                                         |
+|                     | `CMP ebx, 5`                                          |
+|                     | `JGE end_loop`                                        |
+| `// some code here` | `; some code that makes b greater than or equal to 5` |
+|                     | `JMP start_loop`                                      |
+| `}`                 | `end_loop:`                                           |        
+
+### Coding style
+
+Coding style can be run directly in the checker, by pressing `C`, or by using the
+`cs.sh` executable from `checker/cs`. The points are the folowing:
+
+- \>= 10 of `CHECK` => -5 points
+- \>= 5 of `WARNING` => -5 points
+- \>= 1 of `ERROR` => -10 points
+
+## Mentiuni
+
+- The implementation can be done in any file, and the executable must be named 
+  `transpiler`, situated in the root of the folder, same as the initial makefile does
+- For sending the homework, you can use the `make pack` rule, which automatically creates
+  a zip file with the necesarry content already in it. Don't forget to change your name first
+
+## Checker
+
+> ! Atention, the checker doesn't run valgrind by default, but you must pass all the test
+with valgrind in order to get the score. To activate valgrind on your checker, press
+`v`, making sure there is a red border which will show that it is on.
+
+### Instalation steps
+
+You can use the `./install.sh` to install all the dependencies and the checker.
+If you find any errors along this process, try to follow the steps below:
+
+1. Download rustup using
+`curl https://sh.rustup.rs -sSf | sh -s -- -y`. If you get any errors
+after this step, add cargo to the PATH variable using `source "$HOME/.cargo/env"`.
+
+2. Run the following command to install the checker
+```bash
+$ cargo install hw_checker
+```
+
+After install, you can use the `hw_checker` command to run the checker.
+
+### Instructiuni checker
+
+For a list of commands and guides for the checker, please read the README from the
+`src/` directory. If you have any problems running the GUI, you can use the
+`hw_checker --legacy` command to run them in text only mode.
