@@ -1,10 +1,10 @@
-b = b - 55;
-b = b - 22;
-b = b - 70;
-b = b - 90;
-b = b - 50;
-d = d - 82;
-a = a - 67;
-d = d - 83;
-b = b - 28;
-b = b - b;
+SUB ebx, 55
+SUB ebx, 22
+SUB ebx, 70
+SUB ebx, 90
+SUB ebx, 50
+SUB edx, 82
+SUB eax, 67
+SUB edx, 83
+SUB ebx, 28
+SUB ebx, ebx

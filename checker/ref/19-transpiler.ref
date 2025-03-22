@@ -1,8 +1,87 @@
-while (c >= 47)
-while (a > 25)
-while (d >= 87)
-while (d < 52)
-while (d > 61)
-while (c >= 67)
-while (d < 70)
-while (d < 39)
+MOV edx, 0
+start_loop:
+CMP edx, = 54
+XOR eax, 24
+SHR edx, 10
+MOV eax, ebx
+MUL 6
+MOV ebx, eax
+ADD edx, 1
+JMP start_loop
+end_loop:
+MOV ebx, 0
+start_loop:
+CMP ebx, 75
+ADD ecx, 11
+XOR ebx, 80
+SUB edx, ecx
+MOV edx, 69
+ADD ebx, 1
+JMP start_loop
+end_loop:
+MOV ebx, 0
+start_loop:
+CMP ebx, = 86
+MUL 2
+ADD ebx, 1
+JMP start_loop
+end_loop:
+MOV eax, 0
+start_loop:
+CMP eax, 66
+ADD ebx, 28
+MOV eax, 92
+SHR ebx, 21
+ADD eax, 1
+JMP start_loop
+end_loop:
+MOV edx, 0
+start_loop:
+CMP edx, 79
+MOV eax, ebx
+MUL ebx
+MOV ebx, eax
+SUB eax, 25
+XOR ecx, eax
+MOV eax, edx
+MUL 5
+MOV edx, eax
+SHL ecx, 11
+ADD edx, 1
+JMP start_loop
+end_loop:
+MOV edx, 0
+start_loop:
+CMP edx, 47
+MOV eax, ecx
+MUL 10
+MOV ecx, eax
+ADD edx, 1
+JMP start_loop
+end_loop:
+MOV ecx, 0
+start_loop:
+CMP ecx, 29
+OR edx, eax
+ADD ebx, 93
+SHL edx, 30
+MOV ecx, 9
+ADD ecx, 1
+JMP start_loop
+end_loop:
+MOV ecx, 0
+start_loop:
+CMP ecx, 94
+MOV eax, ecx
+DIV 7
+MOV ecx, eax
+ADD ecx, 59
+MOV eax, ecx
+DIV ecx
+MOV ecx, eax
+MOV eax, edx
+MUL 8
+MOV edx, eax
+ADD ecx, 1
+JMP start_loop
+end_loop:

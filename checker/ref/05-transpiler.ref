@@ -1,9 +1,9 @@
-c = c + 65;
-b = b + d;
-b = b + 20;
-d = d + a;
-b = b + d;
-d = d + 23;
-c = c + b;
-c = c + 52;
-a = a + 83;
+ADD ecx, 65
+ADD ebx, edx
+ADD ebx, 20
+ADD edx, eax
+ADD ebx, edx
+ADD edx, 23
+ADD ecx, ebx
+ADD ecx, 52
+ADD eax, 83

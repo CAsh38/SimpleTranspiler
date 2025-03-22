@@ -1,4 +1,4 @@
-a = a + d;
-c = c + 26;
-b = b + b;
-b = b + 63;
+ADD eax, edx
+ADD ecx, 26
+ADD ebx, ebx
+ADD ebx, 63

@@ -1,3 +1,9 @@
-c = c * 8;
-c = c * 1;
-c = c * 6;
+MOV eax, edx
+MUL 8
+MOV edx, eax
+MOV eax, ecx
+MUL ecx
+MOV ecx, eax
+MOV eax, ecx
+MUL ebx
+MOV ecx, eax

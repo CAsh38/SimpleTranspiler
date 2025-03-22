@@ -1,5 +1,5 @@
-a = a >> 23;
-a = a << 28;
-a = a >> 2;
-a = a << 14;
-d = d >> 14;
+SHR edx, 20
+SHR eax, 24
+SHR ebx, 4
+SHR ebx, 7
+SHL edx, 2
