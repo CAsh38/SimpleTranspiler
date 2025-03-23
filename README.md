@@ -2,9 +2,9 @@
 
 ## Assignment: Simple C-to-Assembly Compiler
 
-**Deadline soft**: 4 aprilie 2025, 11:55PM
+**Deadline soft**: 6 aprilie 2025, 11:55PM
 
-**Deadline hard**: 9 aprilie 2025, 11:55PM
+**Deadline hard**: 11 aprilie 2025, 11:55PM
 
 **Authors**
 
