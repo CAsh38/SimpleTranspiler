@@ -1,0 +1,439 @@
+./src/main.c:10: ERROR:POINTER_LOCATION: "foo* bar" should be "foo *bar"
+./src/main.c:10: ERROR:POINTER_LOCATION: "foo * bar" should be "foo *bar"
+./src/main.c:11: ERROR:TRAILING_WHITESPACE: trailing whitespace
+./src/main.c:12: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:13: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:13: CHECK:CAMELCASE: Avoid CamelCase: <To_KeyWord>
+./src/main.c:13: CHECK:CAMELCASE: Avoid CamelCase: <To_REG>
+./src/main.c:14: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:14: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:15: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:16: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:16: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:17: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:18: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:18: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:19: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:20: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:20: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:21: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:26: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:27: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:27: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:27: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:28: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:29: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:30: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:30: ERROR:SPACING: space required after that ',' (ctx:VxV)
+./src/main.c:31: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:31: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:32: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:33: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:33: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:34: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:34: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:35: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:36: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:36: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:37: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:38: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:38: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:39: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:39: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:40: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:41: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:41: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:41: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:42: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:42: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:42: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:43: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:43: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:43: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:44: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:44: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:44: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:45: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:45: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:45: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:46: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:46: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:47: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:48: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:48: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:49: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:49: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:49: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:50: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:50: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:51: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:51: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:51: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:52: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:52: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:53: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:53: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:53: ERROR:SPACING: space required after that ',' (ctx:VxV)
+./src/main.c:54: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:54: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:55: ERROR:TRAILING_WHITESPACE: trailing whitespace
+./src/main.c:55: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:55: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:55: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:56: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:56: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:57: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:57: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:58: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:58: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:59: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:59: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:60: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:60: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:60: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:61: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:61: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:62: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:62: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:63: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:63: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:63: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:64: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:64: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:65: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:65: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:66: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:66: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:67: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:67: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:67: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:68: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:68: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:69: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:69: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:70: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:70: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:71: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:71: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:72: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:72: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:73: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:74: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:74: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:75: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:76: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:76: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:77: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:77: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:77: ERROR:SPACING: space required after that ',' (ctx:VxV)
+./src/main.c:77: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:78: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:78: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:79: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:79: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:80: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:80: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:81: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:81: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:81: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:81: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:82: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:82: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:83: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:83: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:83: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:84: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:84: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:85: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:85: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:86: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:86: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:87: ERROR:TRAILING_WHITESPACE: trailing whitespace
+./src/main.c:87: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:87: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:87: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:88: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:88: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:89: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:89: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:90: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:90: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:91: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:91: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:92: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:92: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:92: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:93: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:93: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:94: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:94: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:95: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:95: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:95: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:96: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:96: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:97: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:97: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:98: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:98: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:99: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:99: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:99: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:100: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:100: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:101: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:101: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:102: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:102: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:103: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:103: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:104: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:104: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:105: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:106: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:106: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:106: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/main.c:107: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:108: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:108: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:109: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:109: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:110: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:111: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:111: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:111: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/main.c:112: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:113: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:113: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:114: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:114: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:115: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:116: WARNING:LONG_FUNCTION: 'perform_instr' function definition is 91 lines, perhaps refactor
+./src/main.c:120: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:121: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:121: ERROR:SPACING: space required after that ',' (ctx:VxV)
+./src/main.c:122: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:123: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:123: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:123: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/main.c:124: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:124: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:125: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:126: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:126: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:127: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:128: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:128: ERROR:ELSE_AFTER_BRACE: else should follow close brace '}'
+./src/main.c:129: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:130: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:130: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:131: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:132: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:132: CHECK:CAMELCASE: Avoid CamelCase: <To_Neg_JMP_Sign>
+./src/main.c:133: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:133: ERROR:SPACING: space required after that ',' (ctx:VxV)
+./src/main.c:136: ERROR:FUNCTION_WITHOUT_ARGS: Bad function definition - int main() should probably be int main(void)
+./src/main.c:137: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:138: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:139: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:140: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:141: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:142: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:142: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:143: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:143: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:144: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:144: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:145: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:145: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:146: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:146: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:147: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:147: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:148: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:148: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:149: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:150: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:150: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:151: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:152: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:152: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:152: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:153: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:153: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:154: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:154: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:155: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:155: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:156: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:156: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:157: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:157: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:157: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:157: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/main.c:158: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:158: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:159: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:159: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:160: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:160: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:161: ERROR:TRAILING_WHITESPACE: trailing whitespace
+./src/main.c:161: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:161: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:161: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:161: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/main.c:162: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:162: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:163: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:163: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:164: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:164: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:165: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:166: CHECK:LONG_LINE: line length of 88 exceeds 80 columns
+./src/main.c:166: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:166: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:167: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:167: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:168: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:168: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:169: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:169: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:170: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:170: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:171: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:171: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:172: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:172: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:173: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:173: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:173: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:174: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:174: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:175: ERROR:TRAILING_WHITESPACE: trailing whitespace
+./src/main.c:175: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:175: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:176: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:176: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:177: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:177: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:178: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:178: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:179: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:179: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:180: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:180: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:181: ERROR:TRAILING_WHITESPACE: trailing whitespace
+./src/main.c:181: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:181: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:181: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:181: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/main.c:182: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:182: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:183: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:183: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:184: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:184: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:185: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:185: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:185: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:186: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:186: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:187: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:187: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:188: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:188: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:189: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:189: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:190: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:190: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:191: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:191: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:192: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:192: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:193: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:194: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:194: ERROR:SPACING: space required before the open parenthesis '('
+./src/main.c:195: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:196: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/main.c:196: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:197: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:198: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/main.c:199: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:4: CHECK:CAMELCASE: Avoid CamelCase: <To_REG>
+./src/transpiler.c:6: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:6: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:6: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:7: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:7: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:7: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:8: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:8: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:8: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:9: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:9: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:9: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:10: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:15: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:15: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:15: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:16: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:16: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:17: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:18: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/transpiler.c:18: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:18: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:18: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:19: ERROR:CODE_INDENT: code indent should use tabs where possible
+./src/transpiler.c:19: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:19: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:20: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:21: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:24: CHECK:CAMELCASE: Avoid CamelCase: <To_Neg_JMP_Sign>
+./src/transpiler.c:26: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:26: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:26: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:26: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:27: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:27: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:27: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:27: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:28: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:28: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:28: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:28: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:29: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:29: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:29: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:29: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:30: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:30: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:30: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:30: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:31: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:31: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:31: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:31: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:32: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:35: CHECK:CAMELCASE: Avoid CamelCase: <To_KeyWord>
+./src/transpiler.c:37: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:37: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:37: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:37: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:38: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:38: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:38: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:38: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:39: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:39: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:39: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:39: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:40: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:40: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:40: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:40: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:41: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:41: ERROR:SPACING: space required before the open parenthesis '('
+./src/transpiler.c:41: ERROR:TRAILING_STATEMENTS: trailing statements should be on next line
+./src/transpiler.c:41: CHECK:COMPARISON_TO_NULL: Comparison to NULL could be written "strstr"
+./src/transpiler.c:42: WARNING:LEADING_SPACE: please, no spaces at the start of a line
+./src/transpiler.c:43: WARNING:MISSING_EOF_NEWLINE: adding a line without newline at end of file
